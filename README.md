@@ -1,46 +1,95 @@
-# Getting Started with Create React App
+🦅 Cordeiro Team – Landing Page
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
-## Available Scripts
 
-In the project directory, you can run:
 
-### `npm start`
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
 
-### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Landing page premium para divulgar os serviços de Personal Trainer Jaziel Cordeiro.
+Construída em React + TypeScript com Material UI (MUI v5), totalmente responsiva e com CTAs diretas para WhatsApp e Instagram.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+🎯 Objetivo
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Dar ao Cordeiro Team 🦅 uma presença digital impactante e profissional, servindo como vitrine para:
 
-### `npm run eject`
+Consultoria online e presencial
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+Apresentação do treinador
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Benefícios e diferenciais
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Passo a passo de funcionamento
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+Antes e depois (provas sociais)
 
-## Learn More
+CTAs fortes para conversão
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+🚀 Tecnologias Utilizadas
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+⚛️ React 18
+
+🟦 TypeScript 5
+
+🎨 Material UI v5
+
+🌐 React Router v6
+
+📦 pnpm
+
+🛠️ Instalação e Uso
+
+Clone o repositório:
+
+git clone https://github.com/seu-usuario/cordeiro-team.git
+cd cordeiro-team
+
+
+Instale as dependências:
+
+pnpm install
+
+
+Inicie o servidor de desenvolvimento:
+
+pnpm start
+
+
+Abra em: 👉 http://localhost:3000
+
+📂 Estrutura
+cordeiro-team/
+├── src/
+│   ├── App.tsx              # Tema global + rotas
+│   ├── index.tsx            # Bootstrap React + BrowserRouter
+│   └── pages/
+│       └── CordeiroTeam.tsx # Landing page principal
+
+📱 Responsividade
+
+✅ Mobile-first (até 600px)
+
+✅ Tablets (600–960px)
+
+✅ Desktop (960px+)
+
+📌 Call To Action
+
+📲 WhatsApp: contato direto e rápido
+
+📸 Instagram: resultados e provas sociais
+
+✨ Preview (mockup exemplo)
+
+📄 Licença
+
+📌 Este projeto é de uso exclusivo para divulgação do Cordeiro Team 🦅.
+❌ Não é permitido o uso ou redistribuição sem autorização.
+
+👤 Autor
+
+Jaziel Cordeiro – Personal Trainer
+📸 Instagram: @jaazielcordeiro_
